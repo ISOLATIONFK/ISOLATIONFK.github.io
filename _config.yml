@@ -24,7 +24,7 @@ repository               : "isolationfk/academicpages.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Your Sidebar Name"
+  name             : "Kai Feng"
   pronouns         : # example: "she/her"  
   bio              : "Ph.D Student"
   location         : "Shanghai, China"
@@ -38,10 +38,10 @@ author:
   googlescholar    : "https://scholar.google.com.hk/citations?user=Va0hP6QAAAAJ&hl"
   inspire-hep      : # URL
   impactstory      : # URL
-  orcid            : "https://orcid.org/yourorcidurl"
+  orcid            : #"https://orcid.org/yourorcidurl"
   semantic         : # URL
   ssrn             : # URL
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
+  pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   researchgate     : # URL
   scopus           : # URL
   zotero           : # URL
