@@ -306,8 +306,10 @@
   }
 
   li {
-    white-space: nowrap;
-  }
+    white-space: normal;
+    overflow-wrap: break-word;
+    line-height: 1.5;
+}
 
   a {
     display: block;
