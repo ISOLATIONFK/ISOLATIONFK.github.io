@@ -12,7 +12,7 @@ My research focuses on wireless communications and emerging technologies for fut
 
 ## Research Interests
 
-- Research Direction I: Satellite-terrestrial Communications
+- Research Direction I: Satellite-Terrestrial Communications
 - Research Direction II: Reconfigurable Intelligent Surfaces (RISs)
 - Research Direction III: Next-Generation Multiple Access (NGMA)
 
@@ -28,7 +28,8 @@ My research focuses on wireless communications and emerging technologies for fut
 
 ## Selected Publications
 
-- XXX.
+- K. Feng et al., "Reconfigurable Intelligent Surface-Aided Cooperative Multi-Satellite System for Energy-Efficient Multi-User Uplink Transmission," IEEE Transactions on Wireless Communications, vol. 25, pp. 14118-14134, 2026.
+- K. Feng  et al., "Reconfigurable Intelligent Surface-Assisted Multisatellite Cooperative Downlink Beamforming,"  IEEE Internet of Things Journal, vol. 11, no. 13, pp. 23222-23235, Jul. 2024.
 
 ## Honors & Awards
 
