@@ -10,7 +10,7 @@ redirect_from:
 I am currently a Ph.D. student at Shanghai Advanced Research Institute, Chinese Academy of Sciences.
 My research focuses on wireless communications and emerging technologies for future mobile communication systems.
 
-I look forward to establishing academic connections and exploring potential research collaborations with researchers who share similar interests.
+I am always open to opportunities for research collaboration and academic exchange. Please feel free to contact me if you share similar research interests.
 
 ## Research Interests
 
