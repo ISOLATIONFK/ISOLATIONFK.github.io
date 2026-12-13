@@ -33,4 +33,4 @@ My research focuses on wireless communications and emerging technologies for fut
 
 ## Honors & Awards
 
-- XXX, 2026.
+- National Scholarship for Doctoral Students, 2026.
