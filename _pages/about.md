@@ -13,8 +13,23 @@ My research focuses on wireless communications and emerging technologies for fut
 ## Research Interests
 
 - Research Direction I: Satellite-terrestrial Communications
-- Research Direction II: Reconfigurable Intelligent Surfaces (RIS)
+- Research Direction II: Reconfigurable Intelligent Surfaces (RISs)
 - Research Direction III: Next-Generation Multiple Access (NGMA)
 
 
+## Education
 
+- **Ph.D.**, Communication and Information Systems,
+  Shanghai Advanced Research Institute, Chinese Academy of Sciences, 2024–Present.
+- **M.Eng.**, Signal and Information Processing,
+  Shanghai Advanced Research Institute, Chinese Academy of Sciences, 2021–2024.
+- **B.Eng.**, Communication Engineering,
+  Sichuan University, 2017–2021.
+
+## Selected Publications
+
+- XXX.
+
+## Honors & Awards
+
+- XXX, 2026.
